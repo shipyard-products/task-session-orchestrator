@@ -2,7 +2,7 @@
 /bin/
 *.exe
 *.out
-task-session-orchestrator
+/task-session-orchestrator
 
 # Node / Wrangler
 node_modules/
