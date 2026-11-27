@@ -1,0 +1,19 @@
+# Binaries
+/bin/
+*.exe
+*.out
+task-session-orchestrator
+
+# Node / Wrangler
+node_modules/
+.wrangler/
+dist/
+*.tsbuildinfo
+
+# Env / Secrets
+.env
+.env.*
+.dev.vars
+
+# OS
+.DS_Store

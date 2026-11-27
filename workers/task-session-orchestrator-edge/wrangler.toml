@@ -1,0 +1,18 @@
+name = "task-session-orchestrator-edge"
+main = "src/index.ts"
+compatibility_date = "2025-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[durable_objects.bindings]]
+name = "TASK_SESSIONS"
+class_name = "TaskSessionDO"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["TaskSessionDO"]
+
+[vars]
+ACCOUNTS_JWKS_URL = "https://accounts.svc.plus/.well-known/jwks.json"
+# Secrets (configure via `wrangler secret put`, never commit):
+#   TASK_SCHEDULER_TOKEN
+#   JWT_ACCESS_SECRET
