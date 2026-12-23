@@ -41,3 +41,9 @@ npm ci
 npx tsc --noEmit
 npm test
 ```
+
+## License
+
+`LicenseRef-MITNC-1.0`
+
+- Supplemental addendum: [LICENSE-MITNC-1.0](LICENSE-MITNC-1.0) (NO CLAUDE License / `MITNC-1.0`, referencing <https://github.com/the-shop/mitnc>; applies to Shipyard Products original works and modifications only while preserving upstream/third-party notices).
